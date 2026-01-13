@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Recursos Interactivos · Seguridad Digital</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:'Montserrat',sans-serif;
+  background:#050b09;
+  color:#eafff6;
+}
+
+/* ===== HEADER ===== */
+header{
+  position:sticky;
+  top:0;
+  background:rgba(5,11,9,.92);
+  backdrop-filter:blur(14px);
+  padding:22px 80px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:50;
+}
+header h1{
+  font-size:17px;
+  letter-spacing:3px;
+  color:#00ffa6;
+}
+nav a{
+  margin-left:30px;
+  text-decoration:none;
+  color:#c8fff0;
+}
+nav a:hover{color:#00ffa6}
+
+/* ===== HERO ===== */
+.hero{
+  max-width:1100px;
+  margin:90px auto 140px;
+  padding:90px 90px;
+  border-radius:50px;
+  background:
+    radial-gradient(circle at top right,rgba(255,255,255,.25),transparent 50%),
+    linear-gradient(135deg,#00a86b,#004d34);
+  position:relative;
+}
+.hero h2{
+  font-size:48px;
+  letter-spacing:4px;
+}
+.hero p{
+  max-width:900px;
+  margin-top:35px;
+  font-size:21px;
+  line-height:2;
+}
+
+/* ===== ZONA DE JUEGOS ===== */
+.juegos{
+  max-width:1400px;
+  margin:0 auto 180px;
+  padding:0 80px;
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  grid-auto-rows:380px;
+  gap:50px;
+}
+
+/* ===== TARJETA ===== */
+.tarjeta{
+  background:#0b1f17;
+  border-radius:45px;
+  padding:35px;
+  box-shadow:0 35px 80px rgba(0,0,0,.6);
+  position:relative;
+  overflow:hidden;
+}
+.tarjeta::before{
+  content:"";
+  position:absolute;
+  inset:-20px;
+  background:linear-gradient(120deg,transparent,rgba(255,255,255,.25),transparent);
+  animation:brillo 6s linear infinite;
+}
+@keyframes brillo{
+  from{transform:translateX(-100%)}
+  to{transform:translateX(100%)}
+}
+.tarjeta h3{
+  position:relative;
+  z-index:1;
+  font-size:22px;
+  letter-spacing:2px;
+  margin-bottom:18px;
+  color:#00ffa6;
+}
+.tarjeta iframe{
+  position:relative;
+  z-index:1;
+  width:100%;
+  height:100%;
+  border:none;
+  border-radius:30px;
+}
+
+/* ===== DISTRIBUCIÓN ÚNICA ===== */
+.j1{grid-column:1 / span 6; grid-row:1}
+.j2{grid-column:7 / span 6; grid-row:1}
+
+.j3{grid-column:3 / span 8; grid-row:2}
+
+.j4{grid-column:1 / span 6; grid-row:3}
+.j5{grid-column:7 / span 6; grid-row:3}
+
+/* ===== BLOQUE FINAL ===== */
+.reflexion{
+  max-width:1000px;
+  margin:0 auto 180px;
+  padding:80px 90px;
+  border-radius:45px;
+  background:linear-gradient(135deg,#003d29,#001e15);
+  text-align:center;
+  font-size:24px;
+  line-height:1.8;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#020605;
+  padding:50px;
+  text-align:center;
+  color:#00ffa6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SEGURIDAD DIGITAL</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="riesgos.html">Riesgos</a>
+    <a href="redes.html">Redes</a>
+    <a href="consejos.html">Consejos</a>
+    <a href="recursos.html">Recursos</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>RECURSOS INTERACTIVOS</h2>
+  <p>
+    El aprendizaje digital se fortalece cuando se combina teoría con práctica.
+    Los siguientes recursos interactivos permiten reforzar conceptos clave
+    sobre seguridad digital, conducta responsable y prevención de riesgos
+    en entornos virtuales.
+  </p>
+</section>
+
+<section class="juegos">
+
+  <div class="tarjeta j1">
+    <h3>Actividad: Seguridad Digital</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      src="https://es.educaplay.com/juego/27342867-a_con_seguridad_digital.html"></iframe>
+  </div>
+
+  <div class="tarjeta j2">
+    <h3>Sopa de Palabras: Conducta Digital</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      src="https://es.educaplay.com/juego/27342857-sopa_de_palabras_redes_y_conducta_digital.html"></iframe>
+  </div>
+
+  <div class="tarjeta j3">
+    <h3>Empareja Conceptos Digitales</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      src="https://es.educaplay.com/juego/27342816-empareja_conceptos_de_redes_y_conducta_digital.html"></iframe>
+  </div>
+
+  <div class="tarjeta j4">
+    <h3>Riesgos Digitales Actuales</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      src="https://es.educaplay.com/juego/27342798-riesgos_digitales_actuales.html"></iframe>
+  </div>
+
+  <div class="tarjeta j5">
+    <h3>Verdadero o Falso</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      src="https://es.educaplay.com/juego/27342785-seguridad_digital_verdadero_o_falso.html"></iframe>
+  </div>
+
+</section>
+
+<div class="reflexion">
+  La educación digital no solo consiste en conocer los riesgos,  
+  sino en desarrollar criterio, responsabilidad y respeto  
+  en cada interacción dentro del entorno virtual.
+</div>
+
+<footer>
+Proyecto Educativo · Seguridad Digital · 2025 – 2026
+</footer>
+
+</body>
+</html>

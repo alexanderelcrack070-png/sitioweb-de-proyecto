@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Riesgos Digitales</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:#050d0a;
+  color:#e6fff4;
+}
+
+/* ===== HEADER ===== */
+header{
+  position:sticky;
+  top:0;
+  background:rgba(5,13,10,.9);
+  backdrop-filter:blur(12px);
+  padding:20px 70px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:100;
+}
+header h1{
+  font-size:18px;
+  letter-spacing:2px;
+  color:#00e6a8;
+}
+nav a{
+  margin-left:26px;
+  text-decoration:none;
+  color:#b6ffe4;
+}
+nav a:hover{color:#00e6a8}
+
+/* ===== BANNER ===== */
+.banner{
+  margin:60px auto 130px;
+  max-width:1100px;
+  padding:70px 80px;
+  border-radius:40px;
+  background:
+    linear-gradient(180deg,#00a86b,#025c3d),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 6px);
+  background-blend-mode:overlay;
+  position:relative;
+  overflow:hidden;
+}
+.banner::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 10% 20%,rgba(255,255,255,.25),transparent 40%);
+  animation:respirar 6s ease-in-out infinite;
+}
+@keyframes respirar{
+  0%,100%{opacity:.35}
+  50%{opacity:.9}
+}
+.banner h2{
+  position:relative;
+  z-index:1;
+  font-size:48px;
+  letter-spacing:3px;
+}
+.banner p{
+  position:relative;
+  z-index:1;
+  max-width:900px;
+  font-size:20px;
+  line-height:1.9;
+  margin-top:25px;
+  color:#eafff6;
+}
+
+/* ===== CONTENIDO ===== */
+.bloque{
+  max-width:1200px;
+  margin:0 auto 160px;
+  padding:0 70px;
+}
+.bloque h3{
+  font-size:36px;
+  color:#00e6a8;
+  margin-bottom:30px;
+}
+.bloque p{
+  font-size:18px;
+  line-height:2;
+  margin-bottom:24px;
+  color:#d7fff1;
+}
+
+/* ===== DISTRIBUCIÓN ===== */
+.lado{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:70px;
+  align-items:center;
+}
+.lado.reverso{
+  grid-template-columns:.8fr 1.2fr;
+}
+
+/* ===== MEDIA ===== */
+.media{
+  border-radius:38px;
+  overflow:hidden;
+  box-shadow:0 35px 70px rgba(0,0,0,.45);
+  position:relative;
+}
+.media img{
+  width:100%;
+  display:block;
+}
+
+/* BOTÓN PLAY */
+.play{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:72px;
+  color:white;
+  background:rgba(0,0,0,.35);
+  text-decoration:none;
+}
+.play:hover{
+  background:rgba(0,0,0,.55);
+}
+
+/* ===== SEPARADOR ===== */
+.separador{
+  width:100%;
+  height:2px;
+  background:linear-gradient(90deg,transparent,#00e6a8,transparent);
+  margin:140px 0;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#020806;
+  padding:45px;
+  text-align:center;
+  color:#00e6a8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SEGURIDAD DIGITAL</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="riesgos.html">Riesgos</a>
+    <a href="redes.html">Redes</a>
+    <a href="consejos.html">Consejos</a>
+    <a href="recursos.html">Recursos</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h2>RIESGOS DIGITALES ACTUALES</h2>
+  <p>
+    El entorno digital ofrece múltiples beneficios, pero también presenta riesgos
+    que pueden afectar la seguridad, privacidad y estabilidad emocional de los
+    usuarios. Conocer estos peligros es el primer paso para prevenirlos.
+  </p>
+</section>
+
+<section class="bloque lado">
+  <div>
+    <h3>Exposición de información personal</h3>
+    <p>
+      Uno de los riesgos más comunes en Internet es la exposición excesiva de datos
+      personales. Fotografías, ubicaciones, números telefónicos y rutinas diarias
+      pueden ser utilizados por terceros con fines malintencionados.
+    </p>
+    <p>
+      Muchos usuarios subestiman el alcance real de sus publicaciones, olvidando que
+      una vez que la información se comparte en línea, pierde el control total sobre
+      su difusión.
+    </p>
+    <p>
+      Esta exposición puede derivar en situaciones de acoso, fraude, extorsión o
+      suplantación de identidad, afectando directamente la seguridad personal.
+    </p>
+  </div>
+  <div class="media">
+    <img src="Engaños, fraudes y suplantación.png" alt="">
+  </div>
+</section>
+
+<div class="separador"></div>
+
+<section class="bloque lado reverso">
+  <div class="media">
+    <img src="https://img.youtube.com/vi/XJMih78xSvI/hqdefault.jpg" alt="Video de YouTube">
+    <a class="play" href="https://youtu.be/XJMih78xSvI" target="_blank">▶</a>
+  </div>
+  <div>
+    <h3>Engaños, fraudes y suplantación</h3>
+    <p>
+      Los fraudes digitales utilizan técnicas cada vez más sofisticadas para engañar
+      a los usuarios. Correos falsos, mensajes fraudulentos y enlaces engañosos buscan
+      obtener información confidencial.
+    </p>
+    <p>
+      La suplantación de identidad es una de las consecuencias más graves de estos
+      engaños, ya que permite a terceros hacerse pasar por otra persona para cometer
+      actos ilícitos.
+    </p>
+    <p>
+      La falta de conocimiento y atención facilita que muchas personas caigan en
+      estos métodos, perdiendo información, dinero o acceso a sus cuentas.
+    </p>
+  </div>
+</section>
+
+<div class="separador"></div>
+
+<section class="bloque lado">
+  <div>
+    <h3>Impacto emocional y psicológico</h3>
+    <p>
+      El uso irresponsable de Internet también puede generar consecuencias emocionales
+      negativas. La presión social, la comparación constante y el acoso digital
+      afectan la autoestima y el bienestar mental.
+    </p>
+    <p>
+      Reconocer estos efectos es fundamental para promover un uso saludable de la
+      tecnología y evitar que el entorno digital se convierta en una fuente de daño.
+    </p>
+  </div>
+  <div class="media">
+    <img src="Gemini_Generated_Image_cywv6lcywv6lcywv.png" alt="">
+  </div>
+</section>
+
+<footer>
+Proyecto Educativo · Seguridad Digital · 2025 – 2026
+</footer>
+
+</body>
+</html>

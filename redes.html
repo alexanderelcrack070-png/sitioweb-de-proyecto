@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Redes Sociales · Seguridad Digital</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:#0a0f1f;
+  color:#e8ebff;
+}
+
+/* ===== HEADER ===== */
+header{
+  position:sticky;
+  top:0;
+  background:rgba(10,15,31,.9);
+  backdrop-filter:blur(12px);
+  padding:20px 70px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:100;
+}
+header h1{
+  font-size:18px;
+  letter-spacing:2px;
+  color:#7da2ff;
+}
+nav a{
+  margin-left:26px;
+  text-decoration:none;
+  color:#c7d3ff;
+}
+nav a:hover{color:#7da2ff}
+
+/* ===== BANNER ===== */
+.banner{
+  max-width:1200px;
+  margin:70px auto 120px;
+  padding:80px 90px;
+  border-radius:44px;
+  background:
+    linear-gradient(135deg,#1c2b6b,#0a0f1f),
+    repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 8px);
+  background-blend-mode:overlay;
+  position:relative;
+  overflow:hidden;
+}
+.banner::after{
+  content:"";
+  position:absolute;
+  inset:-30px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);
+  animation:escaneo 5s linear infinite;
+}
+@keyframes escaneo{
+  from{transform:translateX(-100%)}
+  to{transform:translateX(100%)}
+}
+.banner h2{
+  position:relative;
+  z-index:1;
+  font-size:46px;
+  letter-spacing:3px;
+}
+.banner p{
+  position:relative;
+  z-index:1;
+  max-width:950px;
+  margin-top:30px;
+  font-size:20px;
+  line-height:1.95;
+  color:#dde3ff;
+}
+
+/* ===== CONTENIDO ===== */
+.bloque{
+  max-width:1200px;
+  margin:0 auto 160px;
+  padding:0 80px;
+}
+.bloque h3{
+  font-size:38px;
+  color:#7da2ff;
+  margin-bottom:30px;
+}
+.bloque p{
+  font-size:18px;
+  line-height:2;
+  margin-bottom:26px;
+  color:#d6dcff;
+}
+
+/* ===== ESTRUCTURAS ===== */
+.vertical{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:60px;
+}
+.media-top{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:40px;
+}
+
+/* ===== MEDIA ===== */
+.media-top img{
+  width:100%;
+  border-radius:38px;
+  box-shadow:0 35px 70px rgba(0,0,0,.5);
+  display:block;
+}
+.media-video{
+  position:relative;
+  border-radius:38px;
+  overflow:hidden;
+  box-shadow:0 35px 70px rgba(0,0,0,.5);
+}
+.media-video img{
+  width:100%;
+  display:block;
+}
+.play{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:72px;
+  color:white;
+  background:rgba(0,0,0,.35);
+  text-decoration:none;
+}
+.play:hover{
+  background:rgba(0,0,0,.55);
+}
+
+/* ===== CITA ===== */
+.cita{
+  max-width:1000px;
+  margin:0 auto 160px;
+  padding:70px 80px;
+  border-radius:36px;
+  background:linear-gradient(135deg,#1c2b6b,#121a3a);
+  font-size:26px;
+  line-height:1.6;
+  color:#eef1ff;
+  text-align:center;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#050814;
+  padding:45px;
+  text-align:center;
+  color:#7da2ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SEGURIDAD DIGITAL</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="riesgos.html">Riesgos</a>
+    <a href="redes.html">Redes</a>
+    <a href="consejos.html">Consejos</a>
+    <a href="recursos.html">Recursos</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h2>REDES SOCIALES Y CONDUCTA DIGITAL</h2>
+  <p>
+    Las redes sociales han transformado la forma en que las personas se comunican,
+    comparten información y construyen relaciones. Sin embargo, su uso constante
+    también plantea desafíos importantes relacionados con la privacidad, el
+    comportamiento y la responsabilidad digital.
+  </p>
+</section>
+
+<section class="bloque vertical">
+  <div>
+    <h3>Las redes sociales como espacios de interacción</h3>
+    <p>
+      Las plataformas digitales funcionan como espacios públicos virtuales donde los
+      usuarios interactúan, opinan y comparten aspectos de su vida cotidiana. A
+      diferencia de la comunicación presencial, estas interacciones quedan registradas
+      y pueden ser observadas por una audiencia amplia.
+    </p>
+    <p>
+      Esta característica convierte a las redes sociales en un entorno que requiere
+      normas de comportamiento, respeto y conciencia sobre las consecuencias de cada
+      acción realizada en línea.
+    </p>
+  </div>
+</section>
+
+<section class="bloque media-top">
+  <img src="Gemini_Generated_Image_gezt9dgezt9dgezt.png" alt="">
+  <div>
+    <h3>Construcción de identidad digital</h3>
+    <p>
+      La identidad digital se forma a partir de publicaciones, comentarios, imágenes y
+      reacciones que una persona realiza en redes sociales. Esta identidad puede
+      influir en la percepción que otros tienen del usuario, tanto en el ámbito
+      personal como académico y profesional.
+    </p>
+    <p>
+      Comprender que la identidad digital es una extensión de la identidad real ayuda
+      a fomentar un uso más responsable de las plataformas sociales.
+    </p>
+  </div>
+</section>
+
+<section class="bloque media-top">
+  <div class="media-video">
+    <img src="https://img.youtube.com/vi/riwJmwX_Sn4/hqdefault.jpg" alt="Video de YouTube">
+    <a class="play" href="https://youtu.be/riwJmwX_Sn4" target="_blank">▶</a>
+  </div>
+  <div>
+    <h3>Normas de convivencia digital</h3>
+    <p>
+      La convivencia en redes sociales exige el respeto a los demás, evitando el uso
+      de lenguaje ofensivo, la difusión de información falsa y la participación en
+      situaciones de acoso o discriminación.
+    </p>
+    <p>
+      Promover una cultura digital basada en el respeto contribuye a crear entornos
+      virtuales más seguros y saludables para todos los usuarios.
+    </p>
+  </div>
+</section>
+
+<div class="cita">
+  El uso responsable de las redes sociales no limita la libertad de expresión,  
+  sino que la fortalece mediante el respeto, la conciencia y la responsabilidad.
+</div>
+
+<footer>
+Proyecto Educativo · Seguridad Digital · 2025 – 2026
+</footer>
+
+</body>
+</html>
